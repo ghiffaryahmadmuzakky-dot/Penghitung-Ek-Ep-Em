@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Alur Program Penghitung Energi"/>
+        <attribute name="authors" value="ACER"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-14 10:15:13 AM"/>
+        <attribute name="created" value="QUNFUjtMQVBUT1AtSVBLUktCMk07MjAyNS0wOS0xNDsxMDowMzowMyBBTTsyNjI5"/>
+        <attribute name="edited" value="QUNFUjtMQVBUT1AtSVBLUktCMk07MjAyNS0wOS0xNDsxMDoxNToxMyBBTTsxOzI3NDE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Ep, Ek, Em, m, v, h, g" type="Real" array="False" size=""/>
+            <assign variable="g" expression="10"/>
+            <output expression="&quot;Massa = &quot;" newline="False"/>
+            <input variable="m"/>
+            <output expression="&quot;Kecepatan = &quot;" newline="False"/>
+            <input variable="v"/>
+            <output expression="&quot;Ketinggian = &quot;" newline="True"/>
+            <input variable="h"/>
+            <assign variable="Ep" expression="m*g*h"/>
+            <assign variable="Ek" expression="1/2*m*(v*v)"/>
+            <assign variable="Em" expression="Ep + Ek"/>
+            <output expression="&quot;Energi potensial = &quot;&amp; Ep" newline="True"/>
+            <output expression="&quot;Energi kintetik = &quot;&amp; Ek" newline="True"/>
+            <output expression="&quot;Energi mekanik = &quot;&amp; Em" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
